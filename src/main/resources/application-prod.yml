@@ -1,0 +1,9 @@
+eureka:
+  instance:
+    hostname: ${EUREKA_HOST}
+  server:
+    eviction-interval-timer-in-ms: 30000
+    response-cache-update-interval-ms: 30000
+
+# In production, set these as environment variables:
+# EUREKA_USER, EUREKA_PASSWORD, EUREKA_HOST
