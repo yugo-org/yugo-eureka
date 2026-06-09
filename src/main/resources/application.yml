@@ -7,7 +7,7 @@ spring:
   security:
     user:
       name: ${EUREKA_USER:eureka}
-      password: ${EUREKA_PASSWORD:password}
+      password: ${EUREKA_PASSWORD:eureka_password}
 
 eureka:
   instance:
