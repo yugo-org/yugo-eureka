@@ -7,22 +7,18 @@ spring:
   security:
     user:
       name: ${EUREKA_USER:eureka}
-      password: ${EUREKA_PASSWORD:changeme}
+      password: ${EUREKA_PASSWORD:password}
 
 eureka:
   instance:
-    hostname: localhost
+    hostname: yugo-eureka
   client:
-    # This is the server ? it does not register with itself
     register-with-eureka: false
     fetch-registry: false
     service-url:
       defaultZone: http://${spring.security.user.name}:${spring.security.user.password}@${eureka.instance.hostname}:${server.port}/eureka/
   server:
-    # Wait time before evicting unresponsive instances (seconds)
     eviction-interval-timer-in-ms: 10000
-    # How long to wait before removing instance with no heartbeat (seconds)
-    # Default is 90s ? reduce in dev, keep at 90 in production
     response-cache-update-interval-ms: 3000
 
 management:
