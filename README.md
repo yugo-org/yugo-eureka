@@ -8,6 +8,8 @@ Service registry for the Yugo microservices, built on Netflix Eureka.
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green)](LICENSE)
 
+[Yugo overview](https://github.com/yugo-org) · [Architecture](https://github.com/yugo-org#architecture) · [Run the platform](https://github.com/yugo-org/yugo-infra)
+
 ## What it does
 
 Yugo services register here, and [yugo-gateway](https://github.com/yugo-org/yugo-gateway) looks them up by name to route requests. The registry is protected with HTTP basic auth; only `/actuator/health` is public.
